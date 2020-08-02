@@ -14,6 +14,7 @@ Je suis chargé de mettre en place l'infrastructure de l'entreprise "WoodyToys".
 - ## Serveur base de données :
   * base de données MySql
 - ## Serveur VoIP :
+  * Asterisk
 
 
 ## Liens :
