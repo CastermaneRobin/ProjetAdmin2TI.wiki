@@ -4,7 +4,7 @@
 
 * VPS :
   * Création d'un utilisateur
-  * Accès retirer au compte root
+  * Accès direct retirer au compte root
 * SSH : 
   * Utilisation de Clé RSA lors de la connection
 
